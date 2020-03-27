@@ -32,9 +32,9 @@ Okay so that's how it basically works, it's pretty simple. If you want to use th
 
 ```git clone https://github.com/kemblan/hangman```
 
-It will download to your computer! 
+It will download to your computer! Okay, so you have downloaded all of the files. If you want to run them, go to the folder with the files using 'cd' command and  type it in the Terminal/CMD:
 
-
+```python3 name_of_the_file```
 
 Now, you just have to modify the files however you want by opening them in any text editor like Sublime Text or Atom. After you are done with the file, go to your Terminal/CMD again and type this.
 
