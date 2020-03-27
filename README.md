@@ -51,6 +51,8 @@ After you cloned the files to your computer, to run them go to the folder with t
 ```python3 name_of_the_file```
 
 
+Source : https://chrishyland.github.io/setting-up-python/
+
 
 
 
